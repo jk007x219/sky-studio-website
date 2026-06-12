@@ -3,153 +3,174 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sky Studio</title>
+    <title>Sky Studio | Professional Web Design Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<!-- Navbar -->
-<nav>
-    <div class="logo">Sky Studio</div>
-
+<nav id="nav">
+    <div class="logo">Sky<span>Studio</span></div>
     <ul>
-        <li><a href="#about">เกี่ยวกับ</a></li>
-        <li><a href="#service">บริการ</a></li>
-        <li><a href="#contact">ติดต่อ</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact" class="nav-btn">ติดต่อเรา</a></li>
     </ul>
 </nav>
 
 
-<!-- Hero -->
-<header class="hero">
+<!-- HERO -->
+<section class="hero" id="home">
+    <div>
+        <div class="pill"><span class="pill-dot"></span> Professional Web Agency · Thailand</div>
+        <h1>สร้างเว็บไซต์<br>ที่<em>โดดเด่น</em><br>และน่าเชื่อถือ</h1>
+        <p class="hero-body">ออกแบบและพัฒนาเว็บไซต์ระดับมืออาชีพที่สะท้อนตัวตนของแบรนด์คุณ สวยงาม โหลดเร็ว และรองรับทุกอุปกรณ์</p>
+        <div class="cta-row">
+            <a href="#contact" class="btn-solid">เริ่มต้นโปรเจกต์</a>
+            <a href="#portfolio" class="btn-ghost">ดูผลงาน</a>
+        </div>
+    </div>
 
-    <h1>
-        สร้างเว็บไซต์ที่ทำให้ธุรกิจของคุณเติบโต
-    </h1>
-
-    <p>
-        ออกแบบเว็บไซต์ทันสมัย รองรับทุกอุปกรณ์
-        โหลดเร็ว และเพิ่มความน่าเชื่อถือให้ธุรกิจของคุณ
-    </p>
-
-    <a href="#contact" class="btn">
-        เริ่มต้นกับเรา
-    </a>
-
-</header>
-
-
-<!-- About -->
-<section id="about">
-
-    <h2>เกี่ยวกับเรา</h2>
-
-    <p>
-        Sky Studio คือทีมพัฒนาเว็บไซต์
-        ที่เน้นการออกแบบเรียบหรู ใช้งานง่าย
-        และตอบโจทย์ธุรกิจยุคใหม่
-    </p>
-
+    <div class="hero-visual">
+        <div class="browser">
+            <div class="b-bar">
+                <div class="b-dots"><span></span><span></span><span></span></div>
+                <div class="b-url">skystudio.co.th</div>
+            </div>
+            <div class="b-nav">
+                <div class="b-brand">Sky<span>Studio</span></div>
+                <div class="b-links"><span></span><span></span><span></span></div>
+            </div>
+            <div class="b-hero">
+                <div class="b-pill">Web Agency · Thailand</div>
+                <div class="b-h">สร้างเว็บไซต์<br>ที่<em>โดดเด่น</em></div>
+                <div class="b-p">ออกแบบเว็บไซต์ระดับมืออาชีพสำหรับธุรกิจของคุณ</div>
+                <div class="b-btns">
+                    <div class="b-ba">เริ่มต้นโปรเจกต์</div>
+                    <div class="b-bb">ดูผลงาน</div>
+                </div>
+            </div>
+            <div class="b-stats">
+                <div class="b-stat"><div class="b-sn">100+</div><div class="b-sl">Projects</div></div>
+                <div class="b-stat"><div class="b-sn">50+</div><div class="b-sl">Clients</div></div>
+                <div class="b-stat"><div class="b-sn">5 yrs</div><div class="b-sl">Experience</div></div>
+            </div>
+        </div>
+    </div>
 </section>
 
 
-<!-- Service -->
-<section id="service">
+<!-- STATS -->
+<div class="stats-band">
+    <div class="s-cell">
+        <div class="s-num">100<sup>+</sup></div>
+        <div class="s-lbl">Website Projects</div>
+    </div>
+    <div class="s-cell">
+        <div class="s-num">50<sup>+</sup></div>
+        <div class="s-lbl">Happy Clients</div>
+    </div>
+    <div class="s-cell">
+        <div class="s-num">5</div>
+        <div class="s-lbl">Years Experience</div>
+    </div>
+</div>
 
-    <h2>บริการของเรา</h2>
 
-    <div class="cards">
+<!-- SERVICES -->
+<section id="services" class="services">
+    <div class="eyebrow teal"><span class="e-dot"></span> What We Do</div>
+    <h2 class="sec-h">บริการของเรา</h2>
+    <p class="sec-sub">ครบครันทุกขั้นตอน ตั้งแต่การออกแบบ การพัฒนา ไปจนถึงการเปิดตัวเว็บไซต์ของคุณ</p>
 
-        <div class="card">
+    <div class="svc-grid">
+        <div class="svc-card reveal">
+            <div class="svc-icon-wrap">🎨</div>
             <h3>Web Design</h3>
-            <p>
-                ออกแบบเว็บไซต์สวยงาม
-                ทันสมัย และเป็นเอกลักษณ์
-            </p>
+            <p>ออกแบบเว็บไซต์ที่สะท้อนตัวตนของแบรนด์ ทันสมัย และสร้างความประทับใจแรกพบที่ดี</p>
         </div>
-
-
-        <div class="card">
-            <h3>Responsive</h3>
-            <p>
-                รองรับมือถือ แท็บเล็ต
-                และคอมพิวเตอร์
-            </p>
+        <div class="svc-card reveal">
+            <div class="svc-icon-wrap">⚡</div>
+            <h3>Fast Performance</h3>
+            <p>เว็บไซต์โหลดเร็ว รองรับ SEO และ Core Web Vitals เพื่อให้ธุรกิจของคุณอยู่บนสุดของ Google</p>
         </div>
-
-
-        <div class="card">
-            <h3>Fast Website</h3>
-            <p>
-                เว็บไซต์โหลดเร็ว
-                รองรับ SEO และ Google
-            </p>
+        <div class="svc-card reveal">
+            <div class="svc-icon-wrap">📱</div>
+            <h3>Responsive Design</h3>
+            <p>รองรับการแสดงผลบนทุกอุปกรณ์ ทั้งมือถือ แท็บเล็ต และ Desktop อย่างสมบูรณ์แบบ</p>
         </div>
-
-
     </div>
-
 </section>
 
 
-<!-- Contact -->
-<section id="contact">
+<!-- PORTFOLIO -->
+<section id="portfolio" class="portfolio">
+    <div class="eyebrow coral"><span class="e-dot"></span> Our Work</div>
+    <h2 class="sec-h">ผลงานที่ผ่านมา</h2>
+    <p class="sec-sub">ตัวอย่างโปรเจกต์ที่เราภาคภูมิใจ ออกแบบตามความต้องการของแต่ละธุรกิจ</p>
 
-    <h2>ติดต่อเรา</h2>
-
-    <p>
-        ติดต่อเราได้ทุกช่องทาง
-    </p>
-
-
-    <div class="social-buttons">
-
-        <a href="tel:0812345678">
-            📞 โทรหาเรา
-        </a>
-
-
-        <a 
-        href="https://line.me/R/ti/p/@yourline" 
-        target="_blank">
-            💚 LINE
-        </a>
-
-
-        <a 
-        href="https://facebook.com/yourpage" 
-        target="_blank">
-            🔵 Facebook
-        </a>
-
-
-        <a 
-        href="mailto:skystudio@gmail.com">
-            ✉️ Email
-        </a>
-
-
-        <a 
-        href="https://maps.google.com/?q=หาดใหญ่ สงขลา"
-        target="_blank">
-            📍 แผนที่
-        </a>
-
+    <div class="port-grid">
+        <div class="port-card reveal">
+            <div class="port-thumb">☕</div>
+            <div class="port-info">
+                <h3>Coffee Shop</h3>
+                <p>Landing Page สำหรับร้านกาแฟ</p>
+                <span class="port-tag">Branding · Web Design</span>
+            </div>
+        </div>
+        <div class="port-card reveal">
+            <div class="port-thumb">🏢</div>
+            <div class="port-info">
+                <h3>Business Website</h3>
+                <p>เว็บไซต์บริษัทระดับมืออาชีพ</p>
+                <span class="port-tag">Corporate · UI/UX</span>
+            </div>
+        </div>
+        <div class="port-card reveal">
+            <div class="port-thumb">🛒</div>
+            <div class="port-info">
+                <h3>Online Store</h3>
+                <p>เว็บไซต์ขายสินค้าออนไลน์</p>
+                <span class="port-tag">E-Commerce · Development</span>
+            </div>
+        </div>
     </div>
+</section>
 
 
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <div class="contact-grid">
+        <div class="contact-text">
+            <div class="eyebrow sky"><span class="e-dot"></span> Get In Touch</div>
+            <h2>พร้อมเริ่มต้น<br><em>โปรเจกต์</em><br>ของคุณแล้วหรือยัง?</h2>
+        </div>
+        <div class="c-links">
+            <a href="https://facebook.com/yourpage" target="_blank" class="c-link reveal">
+                <span class="c-ico">🔵</span>
+                <span><span class="c-lbl">Facebook</span>Sky Studio Official Page</span>
+            </a>
+            <a href="tel:0812345678" class="c-link reveal">
+                <span class="c-ico">📞</span>
+                <span><span class="c-lbl">โทรศัพท์</span>081-234-5678</span>
+            </a>
+            <a href="mailto:info@skystudio.co.th" class="c-link reveal">
+                <span class="c-ico">✉️</span>
+                <span><span class="c-lbl">Email</span>info@skystudio.co.th</span>
+            </a>
+        </div>
+    </div>
 </section>
 
 
 <footer>
-
-    © 2026 Sky Studio. All rights reserved.
-
+    <div class="f-logo">Sky<span>Studio</span></div>
+    <p>© 2026 Sky Studio. All Rights Reserved.</p>
 </footer>
 
+<a href="https://line.me" target="_blank" class="line-float">💚</a>
 
 <script src="script.js"></script>
-
 </body>
 </html>
